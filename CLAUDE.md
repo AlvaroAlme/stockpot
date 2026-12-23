@@ -163,6 +163,9 @@ invitación del autor en ARQUITECTURA §10 y fin tras 2 semanas sin fallos
 graves. **Fase 26 cerrada** el 2026-12-19 con el "ok" del autor.
 **Siguiente:** el autor manda la invitación (empieza la beta) y se arreglan
 los fallos que lleguen a `hola@`.
+**Vista previa del enlace (Open Graph), escrita** el 2026-12-22 (`app-v94`,
+sin desplegar): etiquetas `og:` y `twitter:card` en `index.html` y la
+tarjeta del gorro en `web/img/og-stockpot.jpg` (1200×630, 97 KB).
 
 **LCP de la landing (D-83): escrito el 2026-12-12, sin aprobar**
 (`app-v88`): las capas de la cocina después de la portada (`data-src`),

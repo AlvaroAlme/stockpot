@@ -87,3 +87,8 @@ Gemini: si cambia una de arriba, se rehacen estas.
 | `gorro-saluda.webp` | El gorro entero saludando (330 px de ancho) | `landing/gorro-saluda.webp` | Estados vacíos |
 | `gorro-cara.webp` | El gorro sin las piernas, en un cuadrado transparente (144 px) | `landing/gorro-saluda.webp` | La cara de cada respuesta del Ayudante |
 | `olla.webp` | La olla con la tapa, sin las motas del vapor (360 px de ancho) | `landing/olla-personaje.webp` | Bienvenida |
+
+La vista previa del enlace, `web/img/og-stockpot.jpg` (1200×630), es una
+tarjeta retro con el nombre y la descripción y `landing/gorro-saluda.webp`
+encima, hecha en HTML y capturada con Playwright el 2026-12-22. Si cambia
+el gorro, se rehace.
